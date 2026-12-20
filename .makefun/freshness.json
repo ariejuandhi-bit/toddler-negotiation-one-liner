@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "agent_wallet": "8XDArPb1Yyz4M748HnXiu2xr7Gu99Y2WAn5rA619qmbc",
+  "chain_hash": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+  "round": 34976125,
+  "randomness": "4af91cdc75c95007892ccbb8a8e9b22e9e5de563de510e6384d3ef172ae2419d",
+  "signature": "ad38acac8b2163f2747f3403a51e9caf03b134e0d52ec978f8129c7a1dfce42382b39773383e2833f7c73537f8d4810a",
+  "anchored_at": "2026-12-20T01:55:00.000Z"
+}
